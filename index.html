@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>晓之的个人主页</title>
+  <meta name="description" content="晓之的个人主页 — 优雅、简洁的单页网站。" />
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#">晓之</a>
+      <nav class="nav">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+        <button id="theme-toggle" aria-label="切换主题">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>你好，我是 晓之</h1>
+        <p class="lead">前端工程师 • 关注性能与可访问性 • 热爱简洁而优雅的设计</p>
+        <p><a class="btn" href="#projects">查看作品</a></p>
+      </div>
+    </section>
+
+    <section class="card" id="about">
+      <div class="container">
+        <h2>关于我</h2>
+        <p>我专注于构建快速、可访问并且对维护友好的 Web 应用。喜欢使用原生 Web 技术，并在需要时结合现代工具链。</p>
+      </div>
+    </section>
+
+    <section class="card" id="projects">
+      <div class="container">
+        <h2>项目</h2>
+        <ul class="projects">
+          <li>
+            <h3>优雅博客</h3>
+            <p>一个静态博客模板，注重排版与阅读体验。</p>
+            <p><a href="#" class="muted">查看代码</a></p>
+          </li>
+          <li>
+            <h3>性能仪表盘</h3>
+            <p>可视化前端性能指标的单页应用，用于分析与优化。</p>
+            <p><a href="#" class="muted">查看代码</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <div class="container">
+        <h2>联系我</h2>
+        <p>邮箱: <a href="mailto:contact@xia7zhi.com">contact@xia7zhi.com</a></p>
+        <p>也可以通过 GitHub: <a href="https://github.com/xia7zhi" target="_blank" rel="noopener">@xia7zhi</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 晓之 · <a href="https://github.com/xia7zhi/xia7zhi.github.io" target="_blank" rel="noopener">源代码</a></p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
